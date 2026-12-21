@@ -3,6 +3,8 @@ An unofficial Civilization VI patch that quadruples the glyph cache capacity to 
 
 Civ6 Font Cache Fix 是一个针对《席德·梅尔的文明 VI》的非官方字体渲染修复补丁，旨在解决中文等复杂字符集语言在高分辨率、高 UI 缩放比例下出现的文字闪烁、缺失及渲染卡顿问题。
 
+所有代码由Astra 6.3生成
+
 - 无需替换字体文件。
 - 无需修改游戏资源和 UI 布局。
 - 保留原有字体渲染算法。
